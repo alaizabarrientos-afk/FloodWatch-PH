@@ -1,0 +1,60 @@
+{
+  "barangay": {
+    "name": "Barangay Bagtas, Tanza, Cavite",
+    "center": [14.3398, 120.8485],
+    "radiusMeters": 1500,
+    "boundary": null
+  },
+  "activeHours": 24,
+  "evacuationCenters": [
+    {
+      "name": "Barangay Covered Court",
+      "address": "8VM2+QWC, Bagtas Rd, Tanza, Cavite",
+      "capacity": 200,
+      "lat": 14.3408,
+      "lng": 120.8495,
+      "contact": "Barangay Duty Desk"
+    },
+    {
+      "name": "Bagtas Elementary School",
+      "address": "8VP2+23W, Phase 3 Pabahay, Kanluran, Tanza, Cavite",
+      "capacity": 350,
+      "lat": 14.3385,
+      "lng": 120.847,
+      "contact": "School DRRM Coordinator"
+    }
+  ],
+  "emergencyContacts": [
+    {
+      "name": "National Emergency Hotline",
+      "number": "911",
+      "category": "Emergency"
+    },
+    {
+      "name": "Philippine Red Cross",
+      "number": "143",
+      "category": "Rescue"
+    },
+    {
+      "name": "Barangay Bagtas Hall",
+      "number": "n",
+      "category": "Barangay"
+    },
+    {
+      "name": "Tanza MDRRMO",
+      "number": "",
+      "category": "Disaster response"
+    },
+    {
+      "name": "Bagtas Fire Station (BFP)",
+      "address": "8VM4+39V, Tanza, Cavite",
+      "number": "Configure in config.json",
+      "category": "Fire"
+    },
+    {
+      "name": "Tanza Police Station (PNP)",
+      "number": "0464376558",
+      "category": "Police"
+    }
+  ]
+}

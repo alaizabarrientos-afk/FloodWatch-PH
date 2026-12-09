@@ -1,0 +1,96 @@
+:root{--bg:#f2f6f7;--card:#fff;--ink:#12303b;--mute:#5d7580;--line:#d6e1e5;--water:#17708f;--ankle:#e2b100;--knee:#e8772a;--waist:#c8312b;--ok:#2f8f5b;--r:10px}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1b21;--card:#16272f;--ink:#e6f0f3;--mute:#93a9b2;--line:#27404b;--water:#4db3d6}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{line-height:1.2;margin:0 0 .5rem}h2{font-size:1.35rem}h3{font-size:1.05rem}
+a{color:var(--water)}
+:focus-visible{outline:3px solid var(--water);outline-offset:2px}
+header.top{background:var(--water);color:#fff;padding:.7rem 1rem;display:flex;align-items:center;gap:.75rem;flex-wrap:wrap}
+header.top b{font-size:1.1rem;margin-right:auto}
+header.top button{background:transparent;border:1px solid #fff8;color:#fff}
+nav.tabs{display:flex;gap:.25rem;overflow-x:auto;background:var(--card);border-bottom:1px solid var(--line);padding:.4rem .6rem;position:sticky;top:0;z-index:1000}
+nav.tabs a{padding:.45rem .8rem;border-radius:99px;text-decoration:none;color:var(--ink);white-space:nowrap}
+nav.tabs a.on{background:var(--water);color:#fff}
+main{max-width:900px;margin:0 auto;padding:1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1rem;margin-bottom:.85rem}
+.grid{display:grid;gap:.85rem;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.stat{font-size:2rem;font-weight:700}.mute{color:var(--mute);font-size:.9rem}
+button,.btn{font:inherit;padding:.55rem 1rem;border-radius:8px;border:1px solid var(--water);background:var(--water);color:#fff;cursor:pointer;text-decoration:none;display:inline-block}
+button.alt{background:transparent;color:var(--water)}button.danger{background:var(--waist);border-color:var(--waist)}
+button:disabled{opacity:.5;cursor:default}
+label{display:block;font-weight:600;margin:.7rem 0 .2rem}
+input,select,textarea{font:inherit;width:100%;padding:.55rem;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.row{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+.pill{display:inline-block;padding:.1rem .6rem;border-radius:99px;font-size:.8rem;font-weight:600;color:#fff;background:var(--mute)}
+.pill.ankle{background:var(--ankle);color:#222}.pill.knee{background:var(--knee)}.pill.waist{background:var(--waist)}
+.pill.verified{background:var(--ok)}.pill.rejected{background:#777}
+.map{height:380px;border-radius:var(--r);border:1px solid var(--line);margin-bottom:.85rem}
+.alert{border-left:6px solid var(--water)}.alert.warning{border-color:var(--ankle)}.alert.danger{border-color:var(--waist)}
+.err{color:var(--waist);min-height:1.4em;margin:.5rem 0}
+.auth{max-width:420px;margin:8vh auto;padding:0 1rem}
+.road{display:grid;grid-template-columns:1fr repeat(3,56px);gap:.3rem;align-items:center;padding:.5rem 0;border-bottom:1px solid var(--line)}
+.road span.c{text-align:center;font-size:1.3rem}
+.bar{display:flex;align-items:flex-end;gap:.4rem;height:110px}.bar div{flex:1;background:var(--water);border-radius:4px 4px 0 0;min-height:2px;position:relative}
+.bar small{position:absolute;top:-1.2rem;left:0;right:0;text-align:center}
+img.ph{max-width:100%;border-radius:8px;margin:.5rem 0}
+#toast{position:fixed;bottom:1rem;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:.6rem 1rem;border-radius:8px;display:none;z-index:3000;max-width:90vw}
+@media (prefers-reduced-motion:no-preference){#toast{transition:opacity .2s}}
+
+
+/* ================= FloodWatch PH shared background ================= */
+/* Supplied FLOOD WATCH image is used on login, register, dashboard and all app views. */
+html {
+  min-height: 100%;
+  background: #06264b;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #06264b;
+  background-image:
+    linear-gradient(rgba(3, 25, 52, 0.58), rgba(3, 25, 52, 0.68)),
+    url("assets/floodwatch-background.jpeg");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+/* Keep the app shell transparent so the shared background remains visible. */
+#view,
+#nav,
+main {
+  background: transparent;
+}
+
+/* Frosted, readable panels over the photo. */
+.card,
+.authbox .card,
+.panel,
+.modal-content {
+  background: rgba(248, 252, 255, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.62);
+  box-shadow: 0 10px 28px rgba(0, 18, 45, 0.22);
+  backdrop-filter: blur(7px);
+  -webkit-backdrop-filter: blur(7px);
+}
+
+/* Top bar and navigation stay legible over the image. */
+#topbar {
+  background: rgba(5, 39, 75, 0.94);
+  color: #fff;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+#nav {
+  background: rgba(248, 252, 255, 0.94);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+@media (max-width: 700px) {
+  body {
+    background-attachment: scroll;
+  }
+}
