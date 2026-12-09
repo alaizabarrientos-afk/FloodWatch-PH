@@ -67,3 +67,4 @@ data/            created at runtime (database, uploaded photos)
 - Phone alerts work only while the app is open in the browser (no background push yet).
 - Plain-HTTP deployments are not safe for real logins; use HTTPS.
 # FloodWatch-PH
+# FloodWatch-PH
